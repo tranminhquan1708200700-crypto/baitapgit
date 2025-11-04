@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords"
+    content="jigar sable, portfolio, jigar, full stack dev, personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio" />
+  <meta name="description"
+    content="Welcome to Minh Quan Portfolio. Full-Stack Web Developer and Android App Developer" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Favicon -->
+  <link id='favicon' rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
+  <title>Hồ Sơ Cá Nhân | Trần Minh Quân</title>
+</head>
+
+<body oncontextmenu="return false">
+
+  <!-- pre loader -->
+  <!-- <div class="loader-container">
+  <img draggable="false" src="./assets/images/preloader.gif" alt="">
+</div> -->
+
+  <!-- navbar starts -->
+  <header>
+    <a href="/" class="logo"><i class="fab fa-node-js"></i> Minh Quân</a>
+
+    <div id="menu" class="fas fa-bars"></div>
+    <nav class="navbar">
+      <ul>
+        <li><a class="active" href="#home">Trang Chủ</a></li>
+        <li><a href="#about">Giới Thiệu</a></li>
+        <li><a href="#skills">Kỹ Năng</a></li>
+        <li><a href="#education">Học Vấn</a></li>
+        <li><a href="#work">Công Việc</a></li>
+        <li><a href="#experience">Kinh Nghiệm</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- navbar ends -->
+
+
+  <!-- hero section starts -->
+  <section class="home" id="home">
+    <div id="particles-js"></div>
+
+    <div class="content">
+      <h2>Chào bạn nhé<br /> Tôi là Quân <span>Trần Minh Quân</span></h2>
+      <p>Tôi Thích <span class="typing-text"></span></p>
+      <a href="#about" class="btn"><span>Giới Thiệu Về Tôi</span>
+        <i class="fas fa-arrow-circle-down"></i>
+      </a>
+      <div class="socials">
+        <ul class="social-icons">
+          <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/jigar-sable/"
+              target="_blank"><i class="fab fa-linkedin"></i></a></li>
+          <li><a class="github" aria-label="GitHub" href="https://github.com/jigar-sable" target="_blank"><i
+                class="fab fa-github"></i></a></li>
+          <li><a class="twitter" aria-label="Twitter" href="https://twitter.com/jigar_sable" target="_blank"><i
+                class="fab fa-twitter"></i></a></li>
+          <li><a class="telegram" aria-label="Telegram" href="https://t.me/lifecode5" target="_blank"><i
+                class="fab fa-telegram-plane"></i></a></li>
+          <li><a class="instagram" aria-label="Instagram" href="https://www.instagram.com/jigarsable.dev"><i
+                class="fab fa-instagram" target="_blank"></i></a></li>
+          <li><a class="dev" aria-label="Dev" href="https://www.instagram.com/" target="_blank"><i
+                class="fab fa-dev"></i></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="image">
+      <img draggable="false" class="tilt"
+        src="data:image/jpeg;base64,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"
+        alt="">
+    </div>
+  </section>
+  <!-- hero section ends -->
+
+
+  <!-- about section starts -->
+  <section class="about" id="about">
+    <h2 class="heading"><i class="fas fa-user-alt"></i> Giới Thiệu <span>Về Tôi</span></h2>
+
+    <div class="row">
+
+      <div class="image">
+        <img draggable="false" class="tilt" src="/Screenshot 2025-11-04 161547.png" alt="">
+      </div>
+      <div class="content">
+        <h3>Tôi là Quân</h3>
+        <span class="tag">Lập Trình Viên</span>
+
+        <p>Xin chào, tôi là Trần Minh Quân, sinh viên lớp 19-08, ngành Công nghệ thông tin. Tôi là người năng động, ham
+          học hỏi và luôn muốn trau dồi kỹ năng để hoàn thiện bản thân, đặc biệt trong lĩnh vực công nghệ và sáng tạo.
+        </p>
+
+        <div class="box-container">
+          <!-- <div class="box">
+              <p><span> age: </span> 20</p>
+              <p><span> phone : </span> +91 XXX-XXX-XXXX</p>
+            </div> -->
+          <div class="box">
+            <p><span> email : </span> tranminhquan1708200700@gmail.com</p>
+            <p><span> place : </span> Hà Nội , Đại học Đại Nam</p>
+          </div>
+        </div>
+
+        <div class="resumebtn">
+          <a href="https://drive.google.com/file/d/1rZiXl562q7aVyk1kJ2nO85YBAq8ixTiw/view" target="_blank"
+            class="btn"><span>Tóm Tắt </span>
+            <i class="fas fa-chevron-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- about section ends -->
+
+  <!-- skills section starts -->
+  <section class="skills" id="skills">
+
+    <h2 class="heading"><i class="fas fa-laptop-code"></i> Kỹ năng & <span>Khả năng</span></h2>
+
+    <div class="container">
+      <div class="row" id="skillsContainer">
+
+        <!-- <div class="bar">
+              <div class="info">
+                <img src="https://img.icons8.com/color/48/000000/adobe-xd.png"/>
+                <span>AdobeXD</span>
+              </div>
+            </div> -->
+
+      </div>
+    </div>
+  </section>
+  <!-- skills section ends -->
+
+
+  <!-- education section starts -->
+  <section class="education" id="education">
+
+    <h1 class="heading"><i class="fas fa-graduation-cap"></i> Học <span>Học vấn</span></h1>
+
+    <p class="qoute">Giáo dục không phải là học thuộc lòng sự thật mà là rèn luyện trí óc để suy nghĩ.</p>
+
+    <div class="box-container">
+
+      <div class="box">
+        <div class="image">
+          <img draggable="false"
+            src="https://atm273446-s3user.vcos.cloudstorage.com.vn/dhdainam/asset/images/banners/TR%C3%81N%20WEB%20T%E1%BB%90T%20NGHI%E1%BB%86P%20NHANH%20VI%E1%BB%86C%20L%C3%80M%20NGAY-01%20%281%29.jpg"
+            alt="">
+        </div>
+        <div class="content">
+          <h3>Cử nhân Kỹ thuật Công nghệ Thông tin</h3>
+          <p>Đại Học Đại Nam |DNU</p>
+          <h4>2026-2027 | DNU</h4>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="image">
+          <img draggable="false"
+            src="https://atm273446-s3user.vcos.cloudstorage.com.vn/dhdainam/asset/images/departments/image%20%284%29.jpg"
+            alt="">
+        </div>
+        <div class="content">
+          <h3>DNU</h3>
+          <p>Sinh Viên khóa 19-08|DNU </p>
+          <h4>2026-2027 | DNU</h4>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- education section ends -->
+
+
+  <!-- work project section starts -->
+  <section class="work" id="work">
+
+    <h2 class="heading"><i class="fas fa-laptop-code"></i> Dự Án <span>Thực Hiện</span></h2>
+
+    <div class="box-container">
+
+      <!-- <div class="box tilt">
+      <img draggable="false" src="./assets/images/projects/portfolio1.PNG" alt="" />
+      <div class="content">
+        <div class="tag">
+        <h3>Portfolio Website</h3>
+        </div>
+        <div class="desc">
+          <p>Personal portfolio website. Don't need much info about it, just scroll down. You're here only!</p>
+          <div class="btns">
+            <a href="#" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
+            <a href="https://github.com/jigar-sable/Portfolio-Website" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+    </div>
+
+    <div class="viewall">
+      <a href="/projects" class="btn"><span>Tất Cả</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+
+  </section>
+  <!-- work project section ends -->
+
+  <!-- experience section starts -->
+  <section class="experience" id="experience">
+
+    <h2 class="heading"><i class="fas fa-briefcase"></i> Kinh Nghiệm </h2>
+
+    <div class="timeline">
+
+      <div class="container right">
+        <div class="content">
+          <div class="tag">
+            <h2>Tự Học</h2>
+          </div>
+          <div class="desc">
+            <h3>Tìm Hiểu và học tập</h3>
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="morebtn">
+        <a href="/experience" class="btn"><span>Tất Cả</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- experience section ends -->
+
+  <!-- contact section starts -->
+  <section class="contact" id="contact">
+
+    <h2 class="heading"><i class="fas fa-headset"></i> Liên <span>hệ</span></h2>
+
+    <div class="container">
+      <div class="content">
+        <div class="image-box">
+          <img draggable="false" src="./assets/images/contact1.png" alt="">
+        </div>
+        <form id="contact-form">
+
+          <div class="form-group">
+            <div class="field">
+              <input type="text" name="tên" placeholder="tên" required>
+              <i class='fas fa-user'></i>
+            </div>
+            <div class="field">
+              <input type="text" name="email" placeholder="Email" required>
+              <i class='fas fa-envelope'></i>
+            </div>
+            <div class="field">
+              <input type="text" name="SĐT" placeholder="SĐT">
+              <i class='fas fa-phone-alt'></i>
+            </div>
+            <div class="message">
+              <textarea placeholder="Lời Nhắn" name="Lời Nhắn" required></textarea>
+              <i class="fas fa-comment-dots"></i>
+            </div>
+          </div>
+          <div class="button-area">
+            <button type="submit">
+              GỬI <i class="fa fa-paper-plane"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- contact section ends -->
+
+
+  <!-- footer section starts -->
+  <section class="footer">
+
+    <div class="box-container">
+
+      <div class="box">
+        <h3>Danh Mục của Quân</h3>
+        <p>Cảm ơn bạn đã ghé thăm trang web danh mục cá nhân của tôi. Kết nối với tôi qua mạng xã hội. <br /> <br />
+          Tiếp tục vươn lên
+          🚀. Kết nối với tôi qua trò chuyện trực tiếp!</p>
+      </div>
+
+      <div class="box">
+        <h3>liên kết nhanh</h3>
+        <a href="#home"><i class="fas fa-chevron-circle-right"></i> Trang Chủ
+          <a href="#about"><i class="fas fa-chevron-circle-right"></i> Giới Thiệu</a>
+          <a href="#skills"><i class="fas fa-chevron-circle-right"></i> Kỹ Năng</a>
+          <a href="#education"><i class="fas fa-chevron-circle-right"></i> Giáo Dục</a>
+          <a href="#work"><i class="fas fa-chevron-circle-right"></i> Công Việc</a>
+          <a href="#experience"><i class="fas fa-chevron-circle-right"></i> Kinh Nghiệm</a>
+      </div>
+
+      <div class="box">
+        <h3>contact info</h3>
+        <p> <i class="fas fa-phone"></i>+84 079-925-5567</p>
+        <p> <i class="fas fa-envelope"></i>tranminhquan1708200700@gmail.com</p>
+        <p> <i class="fas fa-map-marked-alt"></i>Hà Nội,Đại Học Đại Nam</p>
+        <div class="share">
+
+          <a href="https://www.linkedin.com/in/jigar-sable" class="fab fa-linkedin" aria-label="LinkedIn"
+            target="_blank"></a>
+          <a href="https://github.com/jigar-sable" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
+          <a href="mailto:jigarsable21@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank"></a>
+          <a href="https://twitter.com/jigar_sable" class="fab fa-twitter" aria-label="Twitter" target="_blank"></a>
+          <a href="https://t.me/lifecode5" class="fab fa-telegram-plane" aria-label="Telegram" target="_blank"></a>
+        </div>
+      </div>
+    </div>
+
+    <h1 class="credit">Được Thiết Kế <i class="fa fa-heart pulse"></i> bởi <a
+        href="https://www.linkedin.com/in/jigar-sable"> Minh Quân</a></h1>
+
+  </section>
+  <!-- footer section ends -->
+
+
+  <!-- scroll top btn -->
+  <a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
+  <!-- scroll back to top -->
+
+
+  <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
+  <!-- jquery cdn -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+    integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- typed.js cdn -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"
+    integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- particle.js links -->
+  <script src="./assets/js/particles.min.js"></script>
+  <script src="./assets/js/app.js"></script>
+
+  <!-- vanilla tilt.js links -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
+    integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- scroll reveal anim -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
+
+  <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
